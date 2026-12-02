@@ -8,8 +8,9 @@
 
 (defn main
   []
-  (-> "input/input.txt"
+  (println (-> "input/input.txt"
       slurp
       str/split-lines
       common/parse-input
       solve))
+)
