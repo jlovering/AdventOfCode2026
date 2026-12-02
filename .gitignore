@@ -11,3 +11,6 @@ input.txt
 #Internal
 .aoc_current
 schedule.csv
+
+.lsp/*
+.clj-kondo/*
