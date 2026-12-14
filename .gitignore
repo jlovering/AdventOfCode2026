@@ -14,3 +14,6 @@ schedule.csv
 
 .lsp/*
 .clj-kondo/*
+
+.lein-failures
+*/target/*
