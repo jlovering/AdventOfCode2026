@@ -6,7 +6,7 @@ LANGUAGE=${AOC_LANGUAGE:=Python}
 DIR=$1
 shift
 
-DAY=${AOC_DAY:=""}
+DAY=""
 FORCE=""
 
 # Parse remaining options
@@ -33,9 +33,9 @@ done
 
 if [ -z "$DAY" ] 
 then
-    echo "Error: No day specified on init"
-    show_usage
-    exit 2
+    echo "Assuming next day"
+    DAY=${AOC_DAY:=""}
+    ((DAY=DAY+1))
 fi
 
 if [ -z "$LANGUAGE" ] 

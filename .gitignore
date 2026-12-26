@@ -17,3 +17,7 @@ schedule.csv
 
 .lein-failures
 */target/*
+
+*/failure/*
+out.log
+out.txt
